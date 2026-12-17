@@ -1,1 +1,1 @@
-http://panel.ryuichi.cv:3000
+http://panel5.ryuichi.cv:2000
